@@ -47,8 +47,6 @@ Utilizo Linux como ambiente principal de trabalho e estudo.
 
 ![Skills](https://skillicons.dev/icons?i=cpp,rust,java,py,gamemakerstudio,lua,css,mysql,arduino,linux,arch,nix,windows,bash,neovim,vscodium,obsidian,git,github,cloudflare&perline=10)
 
-<sub>Lua: conhecimento básico, usado em configurações do Hyprland. MySQL: utilizo o Workbench.</sub>
-
 <!-- Personal favorites -->
 <details>
 <summary><strong>Favoritos pessoais</strong></summary>
