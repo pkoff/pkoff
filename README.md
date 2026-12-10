@@ -1,75 +1,77 @@
-![](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Fala%2C+eu+sou+o+Pedro+%F0%9F%91%8B;C%2B%2B+%C2%B7+Rust+%C2%B7+Java+%C2%B7+Python;Linux+%C2%B7+hardware+%C2%B7+jogos)
+![](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&width=435&lines=Pedro+Caio;Desenvolvedor+de+software;Sistemas+%C2%B7+Embarcados+%C2%B7+Jogos)
 
-Dev em formação que curte programação de sistemas, eletrônica e game dev.
-Vivo no terminal, num notebook com Artix Linux, e sempre tem alguma coisa em construção.
+Desenvolvedor com interesse em programação de sistemas, sistemas embarcados e desenvolvimento de jogos.
+Utilizo Linux como ambiente principal de trabalho e estudo.
 
 ---
 
-### 👤 Info
+### Sobre
 
 <details>
-<summary><strong>📘 Sobre mim</strong></summary>
+<summary><strong>Mais informações</strong></summary>
 <br>
 <p>
-  Oi, eu sou o Pedro (<code>pkoff</code>).<br>
-  Comecei na programação por curiosidade de entender como as coisas funcionam por baixo dos panos, e isso me levou de C++ e Rust até placas como ESP32 e Arduino. Também mexo com redes no Cisco Packet Tracer e faço jogos em GameMaker.
+  Meu nome é Pedro Caio (<code>pkoff</code>). Trabalho principalmente com C++ e Rust, e também desenvolvo em Java e Python.
+  Tenho experiência com microcontroladores (Arduino e ESP32), simulação de redes no Cisco Packet Tracer e desenvolvimento de jogos em GameMaker.
 </p>
 <p>
-  Fora do código, passo o tempo customizando meu setup Linux (Hyprland, kitty, neovim) e testando ideia nova.
+  Mantenho meu ambiente Linux configurado de forma personalizada, com gerenciador de janelas Wayland e configurações versionadas em dotfiles.
 </p>
 
-  **🛠️ Setup:**
-  Artix Linux (dinit) · Hyprland · kitty · neovim
+| | |
+|---|---|
+| **Sistemas** | Artix Linux (dinit), NixOS |
+| **Ambiente gráfico** | Hyprland |
+| **Terminal** | kitty, foot |
+| **Editor** | Neovim |
 
-  **🎯 Foco atual:**
-  Programação de sistemas, projetos com ESP32 e jogos que valem a pena jogar.
+**Foco atual:** programação de sistemas, projetos com ESP32 e desenvolvimento de jogos.
 
 </details>
 
-**📧 Onde me achar**
+**Contato**
 
-[![Reddit](https://img.shields.io/badge/u%2Fpkoff-FF4500?style=for-the-badge&logo=reddit&logoColor=ffffff)](https://reddit.com/user/pkoff) [![YouTube](https://img.shields.io/badge/@pkoff2-FF0000?style=for-the-badge&logo=youtube&logoColor=ffffff)](https://youtube.com/@pkoff2) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:pkoff2@gmail.com)
+[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpkoff-FF4500?style=for-the-badge&logo=reddit&logoColor=ffffff)](https://reddit.com/user/pkoff) [![YouTube](https://img.shields.io/badge/YouTube-@pkoff2-FF0000?style=for-the-badge&logo=youtube&logoColor=ffffff)](https://youtube.com/@pkoff2) [![Email](https://img.shields.io/badge/Email-pkoff2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:pkoff2@gmail.com)
 
 ---
 
-## 💫 Tech Stack
-
-_**(o que eu uso)**_
-<br>
-<br>
+## Tecnologias
 
 **Linguagens**
 
-![Skills](https://skillicons.dev/icons?i=cpp,rust,java,py,lua,css&perline=8)
-
-![GameMaker](https://img.shields.io/badge/GML-GameMaker-8BC34A?style=for-the-badge&logo=gamemaker&logoColor=white)
+<img height="48" alt="C++" src="https://skillicons.dev/icons?i=cpp" />
+<img height="48" alt="Rust" src="https://skillicons.dev/icons?i=rust" />
+<img height="48" alt="Java" src="https://skillicons.dev/icons?i=java" />
+<img height="48" alt="Python" src="https://skillicons.dev/icons?i=py" />
+<img height="48" alt="GameMaker (GML)" src="https://skillicons.dev/icons?i=gamemakerstudio" />
+<img height="48" alt="Lua" src="https://skillicons.dev/icons?i=lua" />
+<img height="48" alt="CSS" src="https://skillicons.dev/icons?i=css" />
 
 **Hardware e redes**
 
-![Skills](https://skillicons.dev/icons?i=arduino&perline=8)
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+<img height="48" alt="Arduino Uno" src="https://skillicons.dev/icons?i=arduino" />
+<img height="48" alt="ESP32" src="assets/esp32.svg" />
+<img height="48" alt="Cisco Packet Tracer" src="assets/packet-tracer.svg" />
 
 **Banco de dados**
 
-![Skills](https://skillicons.dev/icons?i=mysql&perline=8)
+<img height="48" alt="MySQL" src="https://skillicons.dev/icons?i=mysql" />
 
-**Ferramentas e sistema**
+**Sistema e ferramentas**
 
-![Skills](https://skillicons.dev/icons?i=linux,arch,bash,nvim,git,github&perline=8)
+<img height="48" alt="Linux" src="https://skillicons.dev/icons?i=linux" />
+<img height="48" alt="Arch" src="https://skillicons.dev/icons?i=arch" />
+<img height="48" alt="NixOS" src="https://skillicons.dev/icons?i=nix" />
+<img height="48" alt="Bash" src="https://skillicons.dev/icons?i=bash" />
+<img height="48" alt="Neovim" src="https://skillicons.dev/icons?i=neovim" />
+<img height="48" alt="Git" src="https://skillicons.dev/icons?i=git" />
+<img height="48" alt="GitHub" src="https://skillicons.dev/icons?i=github" />
 
-<!-- Extras -->
-<details>
-<summary><strong>📱 Extras</strong></summary>
-<br>
-
-![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black) ![Kitty](https://img.shields.io/badge/kitty-784DA3?style=for-the-badge&logoColor=white) ![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white)
-
-</details>
+<sub>Lua: conhecimento básico, usado em configurações do Hyprland. MySQL: utilizo o Workbench.</sub>
 
 ---
 
-## 📈 Estatísticas
+## Estatísticas
 
 ![](https://github-profile-trophy.vercel.app/?username=pkoff&theme=onedark&no-frame=true&no-bg=true&margin-w=15&column=7)
 
