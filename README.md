@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Pedro Caio" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&width=520&center=true&lines=Sistemas+%C2%B7+Embarcados+%C2%B7+Jogos;C%2B%2B+%C2%B7+Rust+%C2%B7+Java+%C2%B7+Python;Linux+como+ambiente+de+trabalho" alt="typing" />
+<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&width=520&center=true&lines=Sistemas+%C2%B7+Embarcados+%C2%B7+Jogos;C%2B%2B+%C2%B7+Rust+%C2%B7+Java+%C2%B7+Python;Linux+como+ambiente+de+trabalho" alt="typing" /> -->
 
 </div>
 
