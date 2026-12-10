@@ -63,5 +63,3 @@ Utilizo Linux como ambiente principal de trabalho e estudo.
 ## Estatísticas
 
 ![](https://github-profile-trophy.vercel.app/?username=pkoff&theme=onedark&no-frame=true&no-bg=true&margin-w=15&column=7)
-
-[Voltar ao topo](#readme)
