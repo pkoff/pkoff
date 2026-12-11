@@ -8,7 +8,7 @@
 
 <br>
 
-Prefiro meu maio vazio que o teu inteiro nada
+
 ---
 
 ### Sobre
