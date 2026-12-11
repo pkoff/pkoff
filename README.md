@@ -8,15 +8,12 @@
 
 <br>
 
-Desenvolvedor com interesse em programação de sistemas, sistemas embarcados e desenvolvimento de jogos.
-Utilizo Linux como ambiente principal de trabalho e estudo.
-
 ---
 
 ### Sobre
 
 <details>
-<summary><strong>Mais informações</strong></summary>
+<summary><strong>Info</strong></summary>
 <br>
 <p>
   Meu nome é Pedro Caio (<code>pkoff</code>). Trabalho principalmente com C++ e Rust, e também desenvolvo em Java e Python.
@@ -32,8 +29,6 @@ Utilizo Linux como ambiente principal de trabalho e estudo.
 | **Ambiente gráfico** | Hyprland |
 | **Terminal** | kitty, foot |
 | **Editor** | Neovim |
-
-**Foco atual:** programação de sistemas, projetos com ESP32 e desenvolvimento de jogos.
 
 </details>
 
