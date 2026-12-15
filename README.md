@@ -36,9 +36,9 @@ Também gosto de personalizar meu ambiente Linux: uso um gerenciador de janelas 
 
 <div align="center">
 
-[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpkoff-FF4500?style=for-the-badge&logo=reddit&logoColor=ffffff)](https://reddit.com/user/pkoff)
-[![YouTube](https://img.shields.io/badge/YouTube-@pkoff2-FF0000?style=for-the-badge&logo=youtube&logoColor=ffffff)](https://youtube.com/@pkoff2)
-[![Email](https://img.shields.io/badge/Email-pkoff2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:pkoff2@gmail.com)
+[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpkoff-2d3f5e?style=for-the-badge&logo=reddit&logoColor=b9cbe8&labelColor=0e1117)](https://reddit.com/user/pkoff)
+[![YouTube](https://img.shields.io/badge/YouTube-@pkoff2-2d3f5e?style=for-the-badge&logo=youtube&logoColor=b9cbe8&labelColor=0e1117)](https://youtube.com/@pkoff2)
+[![Email](https://img.shields.io/badge/Email-pkoff2@gmail.com-2d3f5e?style=for-the-badge&logo=gmail&logoColor=b9cbe8&labelColor=0e1117)](mailto:pkoff2@gmail.com)
 
 </div>
 
