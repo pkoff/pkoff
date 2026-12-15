@@ -6,50 +6,71 @@
 
 </div>
 
-<br>
-
-
 ---
 
-### Sobre
+## Sobre
 
 <details>
-<summary><strong>Info</strong></summary>
+<summary><strong> um pouco sobre mim </strong></summary>
+
 <br>
-<p>
-  Meu nome é Pedro Caio (<code>pkoff</code>). Trabalho principalmente com C++ e Rust, e também desenvolvo em Java e Python.
-  Tenho experiência com microcontroladores (Arduino e ESP32), simulação de redes no Cisco Packet Tracer e desenvolvimento de jogos em GameMaker.
-</p>
-<p>
-  Mantenho meu ambiente Linux configurado de forma personalizada, com gerenciador de janelas Wayland e configurações versionadas em dotfiles.
-</p>
+
+Meu nome é Pedro Caio (`pkoff`). Trabalho principalmente com **C++ e Rust**, mas também desenvolvo em **Java e Python**.
+
+Tenho experiência com microcontroladores (Arduino e ESP32), simulação de redes no Cisco Packet Tracer e desenvolvimento de jogos no GameMaker.
+
+Também gosto de personalizar meu ambiente Linux: uso um gerenciador de janelas Wayland e mantenho minhas configurações versionadas em *dotfiles*.
+
+### Meu ambiente
 
 | | |
-|---|---|
-| **Sistemas** | Artix Linux (dinit), NixOS |
+|:--|:--|
+| **Sistemas** | Artix Linux (dinit) · NixOS |
 | **Ambiente gráfico** | Hyprland |
-| **Terminal** | kitty, foot |
+| **Terminais** | kitty · foot |
 | **Editor** | Neovim |
 
 </details>
 
-**Contato**
+### Contato
 
-[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpkoff-FF4500?style=for-the-badge&logo=reddit&logoColor=ffffff)](https://reddit.com/user/pkoff) [![YouTube](https://img.shields.io/badge/YouTube-@pkoff2-FF0000?style=for-the-badge&logo=youtube&logoColor=ffffff)](https://youtube.com/@pkoff2) [![Email](https://img.shields.io/badge/Email-pkoff2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:pkoff2@gmail.com)
+<div align="center">
+
+[![Reddit](https://img.shields.io/badge/Reddit-u%2Fpkoff-FF4500?style=for-the-badge&logo=reddit&logoColor=ffffff)](https://reddit.com/user/pkoff)
+[![YouTube](https://img.shields.io/badge/YouTube-@pkoff2-FF0000?style=for-the-badge&logo=youtube&logoColor=ffffff)](https://youtube.com/@pkoff2)
+[![Email](https://img.shields.io/badge/Email-pkoff2@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:pkoff2@gmail.com)
+
+</div>
 
 ---
 
-## Tecnologias
+## Tecnologias & ferramentas
+
+<div align="center">
 
 ![Skills](https://skillicons.dev/icons?i=cpp,rust,java,py,gamemakerstudio,lua,css,mysql,arduino,linux,arch,nix,windows,bash,neovim,vscodium,obsidian,git,github,cloudflare&perline=10)
 
-<!-- Personal favorites -->
+</div>
+
 <details>
 <summary><strong>Favoritos pessoais</strong></summary>
+
 <br>
 
-![Hyprland](https://img.shields.io/badge/Hyprland-00A9C7?style=for-the-badge&logo=hyprland&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![LibreWolf](https://img.shields.io/badge/LibreWolf-00ACFF?style=for-the-badge&logo=librewolf&logoColor=white) ![Zen Browser](https://img.shields.io/badge/Zen%20Browser-F76F53?style=for-the-badge&logo=zenbrowser&logoColor=white)
-<br>
-![Bitwarden](https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white) ![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white) ![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white) ![Steam](https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white) ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+**Sistema & ambiente**
+
+![Hyprland](https://img.shields.io/badge/Hyprland-00A9C7?style=for-the-badge&logo=hyprland&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![LibreWolf](https://img.shields.io/badge/LibreWolf-00ACFF?style=for-the-badge&logo=librewolf&logoColor=white)
+![Zen Browser](https://img.shields.io/badge/Zen%20Browser-F76F53?style=for-the-badge&logo=zenbrowser&logoColor=white)
+
+**Apps & serviços**
+
+![Bitwarden](https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)
+![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white)
+![Steam](https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 </details>
