@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-label="Fastfetch de Pedro Caio, pkoff">
+  <defs>
+    <clipPath id="panelClip"><rect x="1" y="1" width="958" height="358" rx="8"/></clipPath>
+  </defs>
+  <style>
+    text {
+      font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", "Symbols Nerd Font Mono", "DejaVu Sans Mono", monospace;
+    }
+    .muted { fill: #78858d; }
+    .white { fill: #ecefed; }
+    .blue { fill: #9bb7c2; }
+    .label { fill: #b8c9cf; }
+    .value { fill: #e2e7e7; }
+    .icon {
+      font-family: "Symbols Nerd Font", "Symbols Nerd Font Mono", "JetBrainsMono Nerd Font", "FiraCode Nerd Font", monospace;
+      font-size: 18px;
+      fill: #9bb7c2;
+    }
+  </style>
+
+  <g clip-path="url(#panelClip)">
+    <rect width="960" height="360" fill="#090b0f"/>
+    <rect x="1" y="1" width="958" height="358" rx="8" fill="none" stroke="#34434b" stroke-width="1.5"/>
+
+    <text x="34" y="31" font-size="13" class="blue">pkoff</text>
+    <text x="88" y="31" font-size="13" class="muted">~ $ fastfetch</text>
+    <circle cx="914" cy="26" r="4" fill="#9bb7c2"/>
+    <circle cx="930" cy="26" r="4" fill="#78858d"/>
+
+    <!-- PKOFF ASCII wordmark -->
+    <g font-size="18" font-weight="600" xml:space="preserve">
+      <text x="38" y="66" class="blue"> ____  _  __   ___   _____  _____</text>
+      <text x="38" y="86" class="white">|  _ \| |/ /  / _ \ |  ___||  ___|</text>
+      <text x="38" y="106" class="white">| |_) | ' /  | | | || |_   | |_</text>
+      <text x="38" y="126" class="white">|  __/| . \  | |_| ||  _|  |  _|</text>
+      <text x="38" y="146" class="blue">|_|   |_|\_\  \___/ |_|    |_|</text>
+    </g>
+
+    <!-- Fastfetch-style information panel -->
+    <rect x="28" y="166" width="904" height="174" rx="7" fill="#0c1117" stroke="#53636b" stroke-width="1.2"/>
+    <path d="M28 181 V173 Q28 166 35 166 H925 Q932 166 932 173 V181" fill="none" stroke="#9bb7c2" stroke-opacity=".55"/>
+
+    <g font-size="14">
+      <text x="48" y="194" class="icon"></text>
+      <text x="82" y="194" class="label">user</text>
+      <text x="230" y="194" class="value">pkoff</text>
+
+      <text x="48" y="216" class="icon">󰻀</text>
+      <text x="82" y="216" class="label">distro</text>
+      <text x="230" y="216" class="value">Artix Linux (dinit)  ·  NixOS</text>
+
+      <text x="48" y="238" class="icon"></text>
+      <text x="82" y="238" class="label">wm</text>
+      <text x="230" y="238" class="value">Hyprland</text>
+
+      <text x="48" y="260" class="icon"></text>
+      <text x="82" y="260" class="label">terminal</text>
+      <text x="230" y="260" class="value">kitty  ·  foot</text>
+
+      <text x="48" y="282" class="icon"></text>
+      <text x="82" y="282" class="label">stack</text>
+      <text x="230" y="282" class="value">C++  ·  Rust  ·  Java  ·  Python</text>
+
+      <text x="48" y="304" class="icon"></text>
+      <text x="82" y="304" class="label">embedded</text>
+      <text x="230" y="304" class="value">Arduino  ·  ESP32</text>
+
+      <text x="48" y="326" class="icon"></text>
+      <text x="82" y="326" class="label">tools</text>
+      <text x="230" y="326" class="value">GameMaker  ·  Cisco Packet Tracer</text>
+    </g>
+  </g>
+</svg>
